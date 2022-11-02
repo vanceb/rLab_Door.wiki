@@ -16,8 +16,12 @@ This project provides the ancillary parts of the system, such as:
 
 The controller board has also been designed to allow it to interface with an RFID reader and a Weigand keypad, but these features are not presently coded.
 
-## Main pages
+## Project Repositories
 
 * [rLab Door board designs (Kicad)](https://github.com/vanceb/rLab_Door)
 * [rLab Door Controller code](https://github.com/vanceb/rLab_Door_Code)
  
+## Wiki Main Pages
+
+* [Controller Board](controller)
+* [Pi Interface Board](pi_board)
