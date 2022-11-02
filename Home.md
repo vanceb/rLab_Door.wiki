@@ -1,0 +1,23 @@
+# rLab Door
+
+## Introduction
+
+[rLab](rlab.org.uk) is Reading's hackspace.  
+Members get 24/7 access to the space.  
+Access is controlled through an RFID card reader system.
+
+Authentication is performed using a Raspberry Pi and does not form part of this project.
+This project provides the ancillary parts of the system, such as:
+
+* Power supply and battery backup
+* Driving of the door actuators under the control of the Pi
+* Driving the neopixel indicators
+* Providing a display to ease fault finding
+
+The controller board has also been designed to allow it to interface with an RFID reader and a Weigand keypad, but these features are not presently coded.
+
+## Main pages
+
+* [rLab Door ESP32 code](https://github.com/vanceb/rLab_Door_Code)
+* [rLab Door Kicad boards](https://github.com/vanceb/rLab_Door)
+ 
