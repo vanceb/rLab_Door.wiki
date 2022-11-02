@@ -18,6 +18,6 @@ The controller board has also been designed to allow it to interface with an RFI
 
 ## Main pages
 
-* [rLab Door ESP32 code](https://github.com/vanceb/rLab_Door_Code)
-* [rLab Door Kicad boards](https://github.com/vanceb/rLab_Door)
+* [rLab Door board designs (Kicad)](https://github.com/vanceb/rLab_Door)
+* [rLab Door Controller code](https://github.com/vanceb/rLab_Door_Code)
  
