@@ -13,7 +13,7 @@ This project provides the ancillary parts of the system, such as:
 * Driving of the door actuators under the control of the Pi
 * Driving the neopixel indicators
 * Providing a display to ease fault finding
-* Sending [pushover](pushover.net) alerts for important issues
+* Sending [pushover](https://pushover.net) alerts for important issues
 
 The controller board has also been designed to allow it to interface with an RFID reader and a Weigand keypad, but these features are not presently coded.
 
