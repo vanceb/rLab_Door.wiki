@@ -21,6 +21,15 @@ The controller board has also been designed to allow it to interface with an RFI
 
 As the controller is a custom board and door control is core to the operation of the hackspace, the installation includes a spare controller board. Other components are off the shelf and can be more easily replaced.
 
+## Key information
+
+* Input voltage - 18V, 1.5A, centre positive
+* Fuses
+  * Vin - 2A
+  * Vbatt - 3A
+  * Open1/2 - 2A
+* Serial debug  - 115,200 8 None 1, pinout on [silkscreen](controller#controller)
+  
 ## Project Repositories
 
 * [rLab Door board designs (Kicad)](https://github.com/vanceb/rLab_Door)
