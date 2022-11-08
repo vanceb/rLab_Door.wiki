@@ -15,19 +15,21 @@ The controller provides the following capabilities:
   * 5V supply - A buck converter steps down the battery voltage to 5V, which is then used to drive the connected devices.
   * 3.3V supply - A linear regulator steps down from the 5V supply to provide power for the ESP32.
 
-# Door actuation
+## Door actuation
 
 There are 2 door actuation outputs that could control separate devices.  Initial deployment turns both outputs on together under the command of the Pi.
 
-# Neopixel indication
+## Neopixel indication
 
 The RFID scanner on the door has surrounding neopixels which are controlled by this board.
 
-  * Idle - Breathing type white indication
-  * Open - Green indication
-  * Fail - Red indication
+  * Idle - "Breathing" white indication
+  * Open - Solid green indication
+  * Fail - Solid red indication
 
-# Status display
+## Status display
+
+![LCD Display](img/display.jpg)
 
 The character LCD display on the front of the enclosure provides information to assist with fault finding.
 
