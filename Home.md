@@ -17,7 +17,7 @@ This project provides the ancillary parts of the system, such as:
 
 The controller board has also been designed to allow it to interface with an RFID reader and a Weigand keypad, but these features are not presently coded.
 
-![Controller Internals](/img/internals.jpg)
+![Controller Internals](img/internals.jpg)
 
 As the controller is a custom board and door control is core to the operation of the hackspace, the installation includes a spare controller board. Other components are off the shelf and can be more easily replaced.
 
