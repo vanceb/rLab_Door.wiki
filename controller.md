@@ -56,14 +56,14 @@ Power supply and door actuation test points are available on the bootom centre o
 
 Target test point voltages:
 
-* $17 < V_(in) < 20$
-* $13.75 < V_(batt) < 13.85$
-* $4.9 < V_(5) < 5.1$
-* $3.0 < V_(3) < 3.4$
+* $17 < V_{in} < 20$
+* $13.75 < V_{batt} < 13.85$
+* $4.9 < V_{5} < 5.1$
+* $3.0 < V_{3} < 3.4$
 
 ### Logs
 
-More detailed information on system operation can be found by examining the log files using the serial/programming connector.  The connection details are `115200, 8, none, 1`
+More detailed information on system operation can be found by examining the logs using the serial/programming connector.  The connection details are `115200, 8, none, 1`
 
 ### Pushover notifications
 
@@ -80,3 +80,15 @@ In addition to the above, if the system has wifi then it should send notificatio
 3. Once you are happy with the performance of the new code then upgrade the main controller board and test the operational door.
 4. If the code fails on the operational door then you can substitute the spare controller into the operational door whilst you fix your code.
 5. If the operational door works as expected then upgrade the spare controller board.  You should be able to upgrade the software on the spare board just using the serial/debug connection.  No external power should be required.
+
+## Wifi and Pushover configuration
+
+### Entering configuration mode
+
+Resetting the controller board with the enclosure door open will put the controller into configuration mode.  If you need to reboot the board without it entering configuration mode then you should to hold the tamper switch, or short the tamper input using a jumper.
+
+After around a minute the controller should bring up a wifi access point with SSID of ESP_xxxxxx, where the xxxxxx is the mac address of the ESP32.  The wifi icon on the main display should show an icon of a router rather than the "3 bars" client icon.  Once this icon is visible on the [status display](#display) you should be able to connect to the access point which should bring up the configuration portal.  If the portal is not shown automatically when you join the wifi network then navigate to `192.168.4.1`.
+
+The SSID and password for the main controller are shown on the inside of the enclosure.
+
+Once connected to the configuration portal you can configure the wifi connection details and the Pushover API keys.  Save the updated details and the controller should reboot and connect to the configured wifi network.  The wifi icon on the display should now show "3 bars".  If all goes well then reset the controller again with the tamper switch held in to perform a normal reset then make sure that the system comes up as expected.  If this fails then go through the configuration again.
