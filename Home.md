@@ -30,6 +30,10 @@ As the controller is a custom board and door control is core to the operation of
   * Open1/2 - 2A
 * Serial debug  - `115200, 8, None, 1`, pinout on [silkscreen](controller#controller)
   
+### Opening the enclosure
+
+The enclosure has a nice feature where you can hinge the door.  To achieve this you need to remove the screws completely on the righthand side of the enclosure and then undo the lefthand side only half way.  This lefthand side will then form the hinge for the door.
+
 ## Project Repositories
 
 * [rLab Door board designs (Kicad)](https://github.com/vanceb/rLab_Door)
@@ -41,6 +45,16 @@ As the controller is a custom board and door control is core to the operation of
 * [Controller Board](controller)
 * [Pi Interface Board](pi_board)
 * [USB Serial Programmer](programmer)
+
+## 3D Printed parts
+
+The following STEP files were used to print parts to fit the PCBs and display into the [enclosure](https://amazon.co.uk/gp/product/B09M9116V5/).
+
+* [PCB Mount](img/pcb_fixing.step)
+* [Lid Mount](img/lid_mount.step)
+* [Lid Cut Stencil](img/lid_cut_stencil.step)
+* [Drawer](img/drawer.step)
+
 
 ## Commercial Parts Used
 
