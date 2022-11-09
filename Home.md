@@ -28,7 +28,7 @@ As the controller is a custom board and door control is core to the operation of
   * Vin - 2A
   * Vbatt - 3A
   * Open1/2 - 2A
-* Serial debug  - 115,200 8 None 1, pinout on [silkscreen](controller#controller)
+* Serial debug  - `115200, 8, None, 1`, pinout on [silkscreen](controller#controller)
   
 ## Project Repositories
 

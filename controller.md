@@ -29,7 +29,7 @@ The RFID scanner on the door has surrounding neopixels which are controlled by t
   * Open - Solid green indication
   * Fail - Solid red indication
 
-### Status display
+### Display
 
 ![LCD Display](img/display.jpg)
 
@@ -50,9 +50,20 @@ The system should continue to operate without wifi, and loss of power should be 
 
 If the "Pi" icon is not showing then it is likely that the authorization service may not be running on the Pi and the door will not operate.
 
+### Test Points
+
+Power supply and door actuation test points are available on the bootom centre of the board. There are also LEDs close to the test points for visual quick reference.  The LEDs should be treated with caution as power supplies flow backwards through the circuit and will give false indication.
+
+Target test point voltages:
+
+* $17 < V_(in) < 20$
+* $13.75 < V_(batt) < 13.85$
+* $4.9 < V_(5) < 5.1$
+* $3.0 < V_(3) < 3.4$
+
 ### Logs
 
-More detailed information on system operation can be found by examining the log files using the serial/programming connector.  The connection details are `115,200, 8, none, 1`
+More detailed information on system operation can be found by examining the log files using the serial/programming connector.  The connection details are `115200, 8, none, 1`
 
 ### Pushover notifications
 
@@ -60,3 +71,12 @@ In addition to the above, if the system has wifi then it should send notificatio
 
 ## Software upgrade
 
+[Software]((https://github.com/vanceb/rLab_Door_Code) can be updated through the serial/programming connector.  The [repository]((https://github.com/vanceb/rLab_Door_Code) contains the code as a [Platformio](https://platformio.org/) project, which is best accessed using [VSCode](https://code.visualstudio.com/).
+
+### Suggested upgrade procedure
+
+1. Test offline first - Don't try out your code on the operational door!
+2. If you don't have acess to the full Pi authorization service code then run the [test service](https://github.com/vanceb/rLab_Door_Code/tree/main/pi) on the attached Pi.  This test service sends regular door open and card reject commands to allow the testing of the controller.
+3. Once you are happy with the performance of the new code then upgrade the main controller board and test the operational door.
+4. If the code fails on the operational door then you can substitute the spare controller into the operational door whilst you fix your code.
+5. If the operational door works as expected then upgrade the spare controller board.  You should be able to upgrade the software on the spare board just using the serial/debug connection.  No external power should be required.
