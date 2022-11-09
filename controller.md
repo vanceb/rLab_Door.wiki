@@ -92,3 +92,7 @@ After around a minute the controller should bring up a wifi access point with SS
 The SSID and password for the main controller are shown on the inside of the enclosure.
 
 Once connected to the configuration portal you can configure the wifi connection details and the Pushover API keys.  Save the updated details and the controller should reboot and connect to the configured wifi network.  The wifi icon on the display should now show "3 bars".  If all goes well then reset the controller again with the tamper switch held in to perform a normal reset then make sure that the system comes up as expected.  If this fails then go through the configuration again.
+
+## Schematic
+
+[Schematic diagram](img/controller_schematic.pdf) for the controller and its interfaces.
