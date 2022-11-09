@@ -21,6 +21,12 @@ The controller provides the following capabilities:
 
 There are 2 door actuation outputs that could control separate devices.  Initial deployment turns both outputs on together under the command of the Pi.
 
+> **Warning**
+> There are no [flyback diodes](https://en.wikipedia.org/wiki/Flyback_diode) on the controller board.  Depending on your actuator (inductive load) you may need to wire in some flyback diodes to protect the controller board.
+
+> **Warning**
+> The fuses on the door actuation outputs are only on the switched line.  The 12V supply is **not** fused, although the supply and battery fuses may blow if too much current is drawn.
+
 ### Neopixel indication
 
 The RFID scanner on the door has surrounding neopixels which are controlled by this board.

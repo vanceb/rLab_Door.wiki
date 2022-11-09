@@ -34,8 +34,16 @@ As the controller is a custom board and door control is core to the operation of
 
 * [rLab Door board designs (Kicad)](https://github.com/vanceb/rLab_Door)
 * [rLab Door Controller code](https://github.com/vanceb/rLab_Door_Code)
+* [CH340G USB - Serial Programmer](https://github.com/vanceb/CH340G_Programmer)
  
 ## Wiki Main Pages
 
 * [Controller Board](controller)
 * [Pi Interface Board](pi_board)
+* [USB Serial Programmer](programmer)
+
+## Commercial Parts Used
+
+* [Enclosure](https://amazon.co.uk/gp/product/B09M9116V5/)
+* [Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)
+* [4x20 Character Display with I2C backpack](https://amazon.co.uk/gp/product/B07V6MCZTB)
